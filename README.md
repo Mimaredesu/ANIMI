@@ -4,14 +4,14 @@
 
 **Xem anime trên Android, gọn gàng, thuận tiện, dễ nhìn và không quảng cáo.**
 
-[![Tải APK 1.6.0](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.6.0-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.0/ANIMI-1.6.0.apk)
+[![Tải APK 1.6.1](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.6.1-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.1/ANIMI-1.6.1.apk)
 [![Tất cả phiên bản](https://img.shields.io/badge/T%E1%BA%A5t_c%E1%BA%A3_phi%C3%AAn_b%E1%BA%A3n-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases)
-[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.0/SHA256SUMS.txt)
+[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.1/SHA256SUMS.txt)
 [![Báo lỗi](https://img.shields.io/badge/B%C3%A1o_l%E1%BB%97i-Issues-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/issues)
 
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Dung lượng](https://img.shields.io/badge/Dung_l%C6%B0%E1%BB%A3ng-5.22_MB-555555?style=flat-square)
-![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.6.0-B5E745?style=flat-square)
+![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.6.1-B5E745?style=flat-square)
 
 </div>
 
@@ -20,6 +20,12 @@
 ## Giới thiệu
 
 ANIMI là ứng dụng Android được thiết kế để tối ưu hóa việc xem anime hoàn toàn miễn phí và không quảng cáo với data được lấy trực tiếp từ AnimeVietSub thông qua máy bạn cũng như bảo đảm khả năng hoạt động độc lập chỉ cần app có kết nối với internet. Với giao diện và trình phát riêng. App không nhúng trang web để xem phim và cũng như không chạy quảng cáo của website; riêng máy chủ DU, khi DU đòi kiểm tra trình duyệt, app mở trang player của DU trong một WebView ẩn (không hiển thị, chặn quảng cáo) chỉ để nhận phiên phát.
+
+## Có gì mới ở 1.6.1
+
+- **Sửa DU báo 403 trên một số mạng có IPv6 (thường là 4G):** khi phiên xác minh của DU bị từ chối, ANIMI thử lại một lần qua loại địa chỉ IP còn lại.
+
+Chi tiết: [Release notes v1.6.1](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.6.1).
 
 ## Có gì mới ở 1.6.0
 
@@ -75,7 +81,7 @@ Chi tiết: [Release notes v1.5.0](https://github.com/Mimaredesu/ANIMI/releases/
 
 ## Cài đặt
 
-1. Tải [ANIMI-1.6.0.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.0/ANIMI-1.6.0.apk) về điện thoại.
+1. Tải [ANIMI-1.6.1.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.1/ANIMI-1.6.1.apk) về điện thoại.
 2. Mở file và cho phép cài đặt nếu Android hỏi.
 3. Nếu đã có bản cũ, cài đè lên để giữ dữ liệu. Bản đã cài cũng có thể cập nhật trong **Cài đặt › Về ANIMI › Cập nhật ANIMI**.
 
@@ -118,7 +124,7 @@ ANIMI không liên kết hay được xác nhận bởi các dịch vụ trên.
 
 | File | Kích thước | SHA-256 |
 |---|---|---|
-| `ANIMI-1.6.0.apk` | 5.469.739 byte | `d2b97d24b9d0f241e587568a76ab87d2fc20d8a21a303011ef9082cf66de3a63` |
+| `ANIMI-1.6.1.apk` | 5.470.307 byte | `9c9ff7f3d7fe9956232d93860947673ec961242fd2c4ed7ff65767eb7ac5d8a0` |
 
 ---
 
