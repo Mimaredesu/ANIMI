@@ -4,14 +4,14 @@
 
 **Xem anime trên Android, gọn gàng, thuận tiện, dễ nhìn và không quảng cáo.**
 
-[![Tải APK 1.6.3](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.6.3-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.3/ANIMI-1.6.3.apk)
+[![Tải APK 1.6.4](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.6.4-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.4/ANIMI-1.6.4.apk)
 [![Tất cả phiên bản](https://img.shields.io/badge/T%E1%BA%A5t_c%E1%BA%A3_phi%C3%AAn_b%E1%BA%A3n-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases)
-[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.3/SHA256SUMS.txt)
+[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.4/SHA256SUMS.txt)
 [![Báo lỗi](https://img.shields.io/badge/B%C3%A1o_l%E1%BB%97i-Issues-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/issues)
 
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Dung lượng](https://img.shields.io/badge/Dung_l%C6%B0%E1%BB%A3ng-5.22_MB-555555?style=flat-square)
-![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.6.3-B5E745?style=flat-square)
+![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.6.4-B5E745?style=flat-square)
 
 </div>
 
@@ -20,6 +20,12 @@
 ## Giới thiệu
 
 ANIMI là ứng dụng Android được thiết kế để tối ưu hóa việc xem anime hoàn toàn miễn phí và không quảng cáo với data được lấy trực tiếp từ AnimeVietSub thông qua máy bạn cũng như bảo đảm khả năng hoạt động độc lập chỉ cần app có kết nối với internet. Với giao diện và trình phát riêng. Mặc định app không nhúng trang web để xem phim và không hiện quảng cáo của website. Ngoại lệ là đường Web: khi bạn chọn, hoặc khi cả DU và HDX đều lỗi ở chế độ Tự động, trang phát của tập được mở ngay dưới trình phát ANIMI, chỉ phần video hiện ra, nút và quảng cáo của trang bị ẩn, trang không được mở tab hay chuyển trang. Riêng máy chủ DU, khi DU đòi kiểm tra trình duyệt, app mở trang player của DU trong một WebView ẩn (không hiển thị, chặn quảng cáo) chỉ để nhận phiên phát.
+
+## Có gì mới ở 1.6.4
+
+- **HDX giữ 1080p:** HDX luôn mở bản nét nhất. Khi bản đó lỗi, ANIMI thử lại cùng chất lượng một lần rồi mới hạ xuống bản thấp hơn.
+
+Chi tiết: [Release notes v1.6.4](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.6.4).
 
 ## Có gì mới ở 1.6.3
 
@@ -36,12 +42,6 @@ Chi tiết: [Release notes v1.6.3](https://github.com/Mimaredesu/ANIMI/releases/
 - **Sửa lỗi:** DU với trang phát chỉ cho chạy trong khung nhúng; HDX bản 1080p hỏng tự xuống 720p.
 
 Chi tiết: [Release notes v1.6.2](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.6.2).
-
-## Có gì mới ở 1.6.1
-
-- **Sửa DU báo 403 trên một số mạng có IPv6 (thường là 4G):** khi phiên xác minh của DU bị từ chối, ANIMI thử lại một lần qua loại địa chỉ IP còn lại.
-
-Chi tiết: [Release notes v1.6.1](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.6.1).
 
 ## Ảnh màn hình
 
@@ -75,7 +75,7 @@ Chi tiết: [Release notes v1.6.1](https://github.com/Mimaredesu/ANIMI/releases/
 
 ## Cài đặt
 
-1. Tải [ANIMI-1.6.3.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.3/ANIMI-1.6.3.apk) về điện thoại.
+1. Tải [ANIMI-1.6.4.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.6.4/ANIMI-1.6.4.apk) về điện thoại.
 2. Mở file và cho phép cài đặt nếu Android hỏi.
 3. Nếu đã có bản cũ, cài đè lên để giữ dữ liệu. Bản đã cài cũng có thể cập nhật trong **Cài đặt › Về ANIMI › Cập nhật ANIMI**.
 
@@ -103,7 +103,7 @@ ANIMI không liên kết hay được xác nhận bởi các dịch vụ trên.
 - Đăng nhập Google chỉ mở website trên trình duyệt, chưa chuyển phiên về app.
 - Thông báo nền là kiểm tra định kỳ, không phải đẩy tức thì; nhắc tập AniSense hẹn theo giờ dự đoán nhưng Android vẫn có thể lùi để tiết kiệm pin.
 - Máy chủ DU hiện chỉ có một mức chất lượng, nên tiết kiệm dữ liệu không giảm được dung lượng video DU.
-- HDX chưa hỗ trợ bản 1080p (dùng AV1); tua tới đoạn HDX chưa ai xem có thể chậm vài giây; tải tập về máy vẫn dùng DU.
+- HDX luôn mở bản nét nhất (tới 1080p), nhưng bản chỉ có dạng AV1 thì chưa hỗ trợ; tua tới đoạn HDX chưa ai xem có thể chậm vài giây; tải tập về máy vẫn dùng DU.
 - DU phụ thuộc vào trang player của DU chạy được trong WebView của máy (mở tập chậm thêm khoảng 1–3 giây); WebView ẩn dùng DNS/proxy của hệ thống. Nếu DU đổi cách kiểm tra lần nữa, chế độ Tự động chuyển ngay sang HDX (khi cố định DU thì app hỏi).
 - Lần mở trình phát đầu tiên chưa có khung hình nên vẫn nền đen khi tải; Khi cố định DU, DU hỏng hẳn mất khoảng 1 phút mới tới thẻ đếm ngược (thẻ gợi ý HDX hiện sau 6–15 giây nạp đệm, theo thời gian DU thường cần trên máy bạn; 10 giây khi chưa đủ dữ liệu).
 - Ambient light cần khoảng 10–15 giây đầu mỗi lần mở phim để học vị trí logo; logo chuyển động hoặc watermark gần như trong suốt khó nhận ra.
@@ -119,7 +119,7 @@ ANIMI không liên kết hay được xác nhận bởi các dịch vụ trên.
 
 | File | Kích thước | SHA-256 |
 |---|---|---|
-| `ANIMI-1.6.3.apk` | 5.487.531 byte | `fd0be2da562508c208bdfb4d68f878470ee59349a022d9df65fe3ffab083efc5` |
+| `ANIMI-1.6.4.apk` | 5.487.771 byte | `c13fa372f9886ccadd9a862f013858adce0bdb70264d67ba59f6c4e92bdd74ea` |
 
 ---
 
