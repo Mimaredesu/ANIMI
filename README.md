@@ -4,14 +4,14 @@
 
 **Xem anime trên Android, gọn gàng, thuận tiện, dễ nhìn và không quảng cáo.**
 
-[![Tải APK 1.7.0](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.7.0-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.0/ANIMI-1.7.0.apk)
+[![Tải APK 1.7.1](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.7.1-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.1/ANIMI-1.7.1.apk)
 [![Tất cả phiên bản](https://img.shields.io/badge/T%E1%BA%A5t_c%E1%BA%A3_phi%C3%AAn_b%E1%BA%A3n-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases)
-[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.0/SHA256SUMS.txt)
+[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.1/SHA256SUMS.txt)
 [![Báo lỗi](https://img.shields.io/badge/B%C3%A1o_l%E1%BB%97i-Issues-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/issues)
 
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Dung lượng](https://img.shields.io/badge/Dung_l%C6%B0%E1%BB%A3ng-5.66_MB-555555?style=flat-square)
-![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.7.0-B5E745?style=flat-square)
+![Dung lượng](https://img.shields.io/badge/Dung_l%C6%B0%E1%BB%A3ng-5.67_MB-555555?style=flat-square)
+![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.7.1-B5E745?style=flat-square)
 
 </div>
 
@@ -20,6 +20,14 @@
 ## Giới thiệu
 
 ANIMI là ứng dụng Android được thiết kế để tối ưu hóa việc xem anime hoàn toàn miễn phí và không quảng cáo với data được lấy trực tiếp từ AnimeVietSub thông qua máy bạn cũng như bảo đảm khả năng hoạt động độc lập chỉ cần app có kết nối với internet. Với giao diện và trình phát riêng. Mặc định app không nhúng trang web để xem phim và không hiện quảng cáo của website. Ngoại lệ là đường Web: khi bạn chọn, hoặc khi cả DU và HDX đều lỗi ở chế độ Tự động, trang phát của tập được mở ngay dưới trình phát ANIMI, chỉ phần video hiện ra, nút và quảng cáo của trang bị ẩn, trang không được mở tab hay chuyển trang. Riêng máy chủ DU, khi DU đòi kiểm tra trình duyệt, app mở trang player của DU trong một WebView ẩn (không hiển thị, chặn quảng cáo) chỉ để nhận phiên phát.
+
+## Có gì mới ở 1.7.1
+
+- **Hỏi nhanh hiểu tâm trạng hơn:** ANIMI đoán tâm trạng của bạn từ các câu trả lời (vui hay buồn, êm hay dồn dập), xếp sau những bộ lệch hẳn tâm trạng và ít hỏi câu ngược với điều bạn vừa nói.
+- **Câu hỏi tiếp theo lựa chọn:** chọn tâm trạng hay bối cảnh nào thì có câu hỏi tiếp cho đúng kiểu đó; chọn "Chưa biết nữa" thì ANIMI hỏi hôm nay bạn thế nào (mệt thì gợi bộ êm, buồn thì gợi bộ vui).
+- **Thêm nhiều câu hỏi:** chiến tranh, cổ trang Trung Quốc, thần linh, robot, lời nguyền, giáo viên, yêu tinh, thiếu nhi, bách hợp, đam mỹ, phim 3D và hơn thế nữa.
+
+Chi tiết: [Release notes v1.7.1](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.7.1).
 
 ## Có gì mới ở 1.7.0
 
@@ -35,13 +43,6 @@ Chi tiết: [Release notes v1.7.0](https://github.com/Mimaredesu/ANIMI/releases/
 - **HDX giữ 1080p:** HDX luôn mở bản nét nhất. Khi bản đó lỗi, ANIMI thử lại cùng chất lượng một lần rồi mới hạ xuống bản thấp hơn.
 
 Chi tiết: [Release notes v1.6.4](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.6.4).
-
-## Có gì mới ở 1.6.3
-
-- **Máy chủ Tự động (mặc định mới):** mở tập là ANIMI tìm DU và HDX cùng lúc, máy chủ nào có video trước thì phát ngay. Máy chủ đang phát lỗi hoặc tải quá lâu thì chuyển ngay sang máy chủ kia, không phải chờ đếm ngược; cả hai đều lỗi thì tự mở đường Web cho riêng tập đó. Muốn cố định DU hoặc HDX: Cài đặt › Máy chủ mở tập (ai đã chọn HDX trước đây được giữ nguyên).
-- **DU xem lại được:** DU vừa siết kiểm tra khi phát; ANIMI gửi kèm đúng thông tin mà trình duyệt của máy đã gửi và mở DU nhanh hơn khi DU đang đòi xác minh.
-
-Chi tiết: [Release notes v1.6.3](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.6.3).
 
 ## Ảnh màn hình
 
@@ -75,7 +76,7 @@ Chi tiết: [Release notes v1.6.3](https://github.com/Mimaredesu/ANIMI/releases/
 
 ## Cài đặt
 
-1. Tải [ANIMI-1.7.0.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.0/ANIMI-1.7.0.apk) về điện thoại.
+1. Tải [ANIMI-1.7.1.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.1/ANIMI-1.7.1.apk) về điện thoại.
 2. Mở file và cho phép cài đặt nếu Android hỏi.
 3. Nếu đã có bản cũ, cài đè lên để giữ dữ liệu. Bản đã cài cũng có thể cập nhật trong **Cài đặt › Về ANIMI › Cập nhật ANIMI**.
 
@@ -121,7 +122,7 @@ ANIMI không liên kết hay được xác nhận bởi các dịch vụ trên.
 
 | File | Kích thước | SHA-256 |
 |---|---|---|
-| `ANIMI-1.7.0.apk` | 5.937.004 byte | `bc5dab15c8a22ecfef9f6eadf0a674ea388fa459e0a40fdfc64c05ac3e2132f7` |
+| `ANIMI-1.7.1.apk` | 5.941.368 byte | `669ac41af7b04639faed03bd8fc5bf7157e46a8814849b9e1cb871e18bce0a99` |
 
 ---
 
