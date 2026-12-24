@@ -4,14 +4,14 @@
 
 **Xem anime trên Android, gọn gàng, thuận tiện, dễ nhìn và không quảng cáo.**
 
-[![Tải APK 1.7.1](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.7.1-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.1/ANIMI-1.7.1.apk)
+[![Tải APK 1.7.2](https://img.shields.io/badge/T%E1%BA%A3i_APK-1.7.2-E8193B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.2/ANIMI-1.7.2.apk)
 [![Tất cả phiên bản](https://img.shields.io/badge/T%E1%BA%A5t_c%E1%BA%A3_phi%C3%AAn_b%E1%BA%A3n-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/releases)
-[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.1/SHA256SUMS.txt)
+[![Mã kiểm tra](https://img.shields.io/badge/M%C3%A3_ki%E1%BB%83m_tra-SHA--256-B5E745?style=for-the-badge&logoColor=1d1d1d)](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.2/SHA256SUMS.txt)
 [![Báo lỗi](https://img.shields.io/badge/B%C3%A1o_l%E1%BB%97i-Issues-262626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mimaredesu/ANIMI/issues)
 
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Dung lượng](https://img.shields.io/badge/Dung_l%C6%B0%E1%BB%A3ng-5.67_MB-555555?style=flat-square)
-![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.7.1-B5E745?style=flat-square)
+![Dung lượng](https://img.shields.io/badge/Dung_l%C6%B0%E1%BB%A3ng-5.68_MB-555555?style=flat-square)
+![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn_b%E1%BA%A3n-1.7.2-B5E745?style=flat-square)
 
 </div>
 
@@ -20,6 +20,16 @@
 ## Giới thiệu
 
 ANIMI là ứng dụng Android được thiết kế để tối ưu hóa việc xem anime hoàn toàn miễn phí và không quảng cáo với data được lấy trực tiếp từ AnimeVietSub thông qua máy bạn cũng như bảo đảm khả năng hoạt động độc lập chỉ cần app có kết nối với internet. Với giao diện và trình phát riêng. Mặc định app không nhúng trang web để xem phim và không hiện quảng cáo của website. Ngoại lệ là đường Web: khi bạn chọn, hoặc khi cả DU và HDX đều lỗi ở chế độ Tự động, trang phát của tập được mở ngay dưới trình phát ANIMI, chỉ phần video hiện ra, nút và quảng cáo của trang bị ẩn, trang không được mở tab hay chuyển trang. Riêng máy chủ DU, khi DU đòi kiểm tra trình duyệt, app mở trang player của DU trong một WebView ẩn (không hiển thị, chặn quảng cáo) chỉ để nhận phiên phát.
+
+## Có gì mới ở 1.7.2
+
+- **DU phát lại được:** theo kịp trình phát mới của DU (đổi ngày 18/12). Thêm máy chủ **DU #2**: cùng nguồn với DU nhưng tải qua cổng khác; một cổng hỏng giữa tập thì app tự đổi sang cổng kia.
+- **Đường Web tự nối lại:** đang xem mà trang bị đứng thì app tự mở lại và tua về chỗ cũ.
+- **Cửa sổ nhỏ (PiP)** vẫn phát khi bạn thoát app; tải offline bấm "Thử lại" thì tải tiếp phần còn thiếu.
+- **Biết phim đã đủ tập:** đối chiếu MyAnimeList và AniList để hiện "HOÀN TẤT" kể cả khi web nguồn vẫn ghi "đang chiếu", và báo phim sắp chiếu mùa tới.
+- **Fan cứng phim này:** khối mới trong trang phim khi nguồn có dữ liệu.
+
+Chi tiết: [Release notes v1.7.2](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.7.2).
 
 ## Có gì mới ở 1.7.1
 
@@ -37,12 +47,6 @@ Chi tiết: [Release notes v1.7.1](https://github.com/Mimaredesu/ANIMI/releases/
 - **Mở app nhanh hơn:** giao diện nạp xong nhanh hơn hẳn khi khởi động lạnh.
 
 Chi tiết: [Release notes v1.7.0](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.7.0).
-
-## Có gì mới ở 1.6.4
-
-- **HDX giữ 1080p:** HDX luôn mở bản nét nhất. Khi bản đó lỗi, ANIMI thử lại cùng chất lượng một lần rồi mới hạ xuống bản thấp hơn.
-
-Chi tiết: [Release notes v1.6.4](https://github.com/Mimaredesu/ANIMI/releases/tag/v1.6.4).
 
 ## Ảnh màn hình
 
@@ -65,7 +69,7 @@ Chi tiết: [Release notes v1.6.4](https://github.com/Mimaredesu/ANIMI/releases/
 | Nhóm | Bạn có thể làm gì |
 |---|---|
 | **Khám phá** | Tìm kiếm gợi ý khi gõ, dán link phim/tập để mở thẳng, bộ lọc, lịch chiếu, bảng xếp hạng, sắp chiếu, thư viện A–Z, chọn phim ngẫu nhiên |
-| **Trình phát** | Phòng xem chung cùng Wi‑Fi, phụ đề từ tệp và chỉnh kiểu phụ đề, máy chủ Tự động tìm DU và HDX cùng lúc, lỗi hay tải chậm thì tự chuyển, cả hai lỗi thì sang đường Web (trang DU/HDX), vẫn chọn tay được DU, HDX(ADS) hoặc Web, giữ khung hình khi chuyển tập/lỗi, tua nhanh, giữ để đổi tốc độ, bỏ qua OP/ED, tự chuyển tập, khóa màn hình, Ambient light, PiP, phát lên TV, xem bình luận |
+| **Trình phát** | Phòng xem chung cùng Wi‑Fi, phụ đề từ tệp và chỉnh kiểu phụ đề, máy chủ Tự động tìm DU và HDX cùng lúc, lỗi hay tải chậm thì tự chuyển, cả hai lỗi thì sang đường Web (trang DU/HDX), vẫn chọn tay được DU, DU #2, HDX(ADS) hoặc Web, giữ khung hình khi chuyển tập/lỗi, tua nhanh, giữ để đổi tốc độ, bỏ qua OP/ED, tự chuyển tập, khóa màn hình, Ambient light, PiP, phát lên TV, xem bình luận |
 | **Tài khoản** | Đăng nhập tài khoản nguồn, tủ phim, đánh giá, bình luận, thông báo trả lời và nhắc đến |
 | **Cộng đồng** | Hồ sơ thành viên, bình luận theo tập, mở thẳng tới bình luận từ thông báo |
 | **Lịch chiếu** | Lịch nguồn theo ngày, AniSense đoán giờ tập mới lên, giờ phát sóng tại Nhật, biểu đồ theo giờ |
@@ -76,7 +80,7 @@ Chi tiết: [Release notes v1.6.4](https://github.com/Mimaredesu/ANIMI/releases/
 
 ## Cài đặt
 
-1. Tải [ANIMI-1.7.1.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.1/ANIMI-1.7.1.apk) về điện thoại.
+1. Tải [ANIMI-1.7.2.apk](https://github.com/Mimaredesu/ANIMI/releases/download/v1.7.2/ANIMI-1.7.2.apk) về điện thoại.
 2. Mở file và cho phép cài đặt nếu Android hỏi.
 3. Nếu đã có bản cũ, cài đè lên để giữ dữ liệu. Bản đã cài cũng có thể cập nhật trong **Cài đặt › Về ANIMI › Cập nhật ANIMI**.
 
@@ -91,9 +95,9 @@ ANIMI không có máy chủ riêng: mọi yêu cầu đi thẳng từ điện th
 - **Đường Web (khi bạn chọn, hoặc khi DU và HDX đều lỗi ở chế độ Tự động):** trang phát của tập trên máy chủ DU hoặc HDX được tải trong WebView dưới trình phát ANIMI. Trang tự tải nội dung của nó như khi mở bằng trình duyệt (có thể gồm quảng cáo, nhưng bị ẩn và không được mở tab hay chuyển trang). App chỉ đọc thời gian, trạng thái và kích thước video để điều khiển, không đọc dữ liệu video và không bấm hộ trong trang.
 - **HDX(ADS):** máy chủ video bên thứ ba mà AnimeVietSub liên kết. Ở chế độ Tự động (tìm cùng lúc với DU), khi bạn chọn HDX hoặc khi DU lỗi, app đọc thông tin phát và video MP4 trực tiếp từ nhà cung cấp này, không gửi cookie hay dữ liệu tài khoản.
 - **AniList API** (công khai): giờ phát sóng tại Nhật, mã MyAnimeList cho lịch dự đoán, phần tiếp cho "Mùa mới" và kho phim của Hỏi nhanh (đóng gói sẵn trong app, mỗi tuần tải thêm phim mùa này và mùa trước). Chỉ gửi tên/mã anime, không gửi dữ liệu tài khoản.
-- **Kitsu, Jikan** (API công khai): bổ sung thông tin phim cho Hỏi nhanh khi AniList thiếu. Chỉ gửi tên/mã anime.
+- **Kitsu, Tenrai** ([tenrai.org](https://tenrai.org), API công khai của bên thứ ba đọc dữ liệu MyAnimeList): bổ sung thông tin phim cho Hỏi nhanh; Tenrai còn cho danh sách phim theo mùa và số tập. Chỉ gửi tên/mã anime và mùa.
 - **Bảng âm Hán-Việt** ([hanviet-pinyin-wordlist](https://github.com/ph0ngp/hanviet-pinyin-wordlist), MIT): đóng gói trong app để đọc tên phim Trung Quốc theo âm Hán-Việt; không gọi mạng.
-- **MyAnimeList:** mã định danh và đối chiếu mùa/part, lấy qua AniList; app không gọi MyAnimeList trực tiếp.
+- **MyAnimeList:** mã định danh, đối chiếu mùa/part, trạng thái và số tập, lấy qua AniList và Tenrai; app không gọi MyAnimeList trực tiếp.
 - **GitHub Releases:** kiểm tra và tải bản cập nhật trong app.
 - **YouTube:** mở trailer bằng ứng dụng YouTube khi bạn chọn.
 - **Cloudflare 1.1.1.1 / Google Public DNS:** phân giải tên miền qua HTTPS theo lựa chọn DNS trong Cài đặt. Chỉ gửi tên máy chủ cần phân giải.
@@ -111,7 +115,7 @@ ANIMI không liên kết hay được xác nhận bởi các dịch vụ trên.
 - Lần mở trình phát đầu tiên chưa có khung hình nên vẫn nền đen khi tải; Khi cố định DU, DU hỏng hẳn mất khoảng 1 phút mới tới thẻ đếm ngược (thẻ gợi ý HDX hiện sau 6–15 giây nạp đệm, theo thời gian DU thường cần trên máy bạn; 10 giây khi chưa đủ dữ liệu).
 - Ambient light cần khoảng 10–15 giây đầu mỗi lần mở phim để học vị trí logo; logo chuyển động hoặc watermark gần như trong suốt khó nhận ra.
 - Phòng xem chung chỉ chạy trong cùng mạng Wi‑Fi (không qua Internet); mạng có cách ly thiết bị (Wi‑Fi khách, một số router) sẽ không tìm thấy phòng.
-- Tải offline từ DU: "Thử lại" một tập tải dở sẽ tải lại từ đầu, vì mỗi phiên DU đổi địa chỉ.
+- DU #2 dùng chung trang phát và khóa với DU: DU lỗi ở phần đó thì DU #2 cũng lỗi, nó chỉ giúp khi cổng tải video hỏng.
 - Phát lên TV là phản chiếu màn hình: điện thoại phải mở, chất lượng phụ thuộc Wi-Fi; chưa có Chromecast trực tiếp.
 - Lịch sử chỉ có trên web không kèm mốc thời gian, nên app không biết bạn đã xem hết tập đó chưa.
 - Lịch dự đoán là ước tính từ lịch sử đăng tập, không phải lịch chính thức; điểm bạn tự chấm trên website chưa hiện được trong app.
@@ -122,7 +126,7 @@ ANIMI không liên kết hay được xác nhận bởi các dịch vụ trên.
 
 | File | Kích thước | SHA-256 |
 |---|---|---|
-| `ANIMI-1.7.1.apk` | 5.941.368 byte | `669ac41af7b04639faed03bd8fc5bf7157e46a8814849b9e1cb871e18bce0a99` |
+| `ANIMI-1.7.2.apk` | 5.956.492 byte | `295531f6eafe7255ce809977f0a5367ef40e9f1eef48ae638607c4d206814214` |
 
 ---
 
